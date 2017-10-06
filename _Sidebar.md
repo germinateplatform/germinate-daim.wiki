@@ -11,3 +11,7 @@
 - [[Key Lookup]]
 - [[Regular Expressions]]
 - [[Importing and exporting mapping configuration]]
+
+# Misc
+
+- [[Release Notes]]
