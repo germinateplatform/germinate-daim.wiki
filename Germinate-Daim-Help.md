@@ -1,3 +1,3 @@
-For more information on Germinate Daim, or to download the application, please visit the [http://ics.hutton.ac.uk/germinate-daim](Germinate Daim web site).
+For more information on Germinate Daim, or to download the application, please visit the [Germinate Daim website](http://ics.hutton.ac.uk/germinate-daim).
 
-For help, you can select a topic from the table of contents below, or use the summary list located in the sidebar on the left of every page. Don't hesitate to contact us if you require more information on any issues you have with running Germinate Daim: germinate@hutton.ac.uk
+For help, you can select a topic from the table of contents below, or use the summary list located in the sidebar on the left of every page. Don't hesitate to [contact us](mailto:germinate@hutton.ac.uk) if you require more information on any issues you have with running Germinate Daim.
