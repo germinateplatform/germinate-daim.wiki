@@ -1,7 +1,7 @@
 # Content
 
 - [[Home]]
-- [[Connect To Database]]
+- [[Connect To The Database]]
 - [[Importing Row Data]]
 - [[Importing Matrix Data]]
 - [[Log]]
