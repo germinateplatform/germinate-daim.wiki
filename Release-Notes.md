@@ -1,3 +1,7 @@
+# New in 1.17.10.06
+
+ - **BUG**: Fixed bug where Germinate Daim would identify columns wrongly if they are BOTH key and foreign key and also part of a primary key.
+ - **CHG**: Some necessary changes to move project over to GitHub.
 
 # New in 1.17.03.14
 
